@@ -15,7 +15,7 @@
 
 > [!WARNING]
 >
-> 已经没有维护下去的动力了，就这样
+> 当前仓库体积太大，项目迁移至 https://github.com/caolib/onelight，本仓库已不再维护
 
 ---
 
